@@ -22,5 +22,10 @@ The long-term goal of this project is to provide bladers with a Beyblade X ident
  
 - Make an abstract inheritance hierarchy in Python where BeybladeX (ABC) inherits from Beyblade (ABC), and subclasses (BeybladeX(BX), BeybladeX(UX), and BeybladeX(CX)) inherit from BeybladeX. 
 - Apply object composition by combining Blade, Ratchet, and Bit objects (along with CX-specific blade2 and locking_chip attributes) into complete Beyblade instances using __init__ constructors. 
-- Store and display part attributes, including spin direction, tier, types, stamina, speed, and pricing, through a standardized show_info() method across all classes. 
+- Store and display part attributes, including spin direction, tier, types, stamina, speed, and pricing, through a standardized show_info() method across all classes. Tier will be determined by overall performance in tournament. Types will be based on what the manfacturer(Takara Tomy) puts on its official "specs" and type on the box it is packaged in.
+- Pricing will be determined by retail prices/lowest price you can get the beyblade(however we will include teh retail price of a set if a beyblade can be found in that set).
+- Stamina will be based on player data and user testing and will have 5 tiers(Top tier, Excellent, Good, Average, POOR) and will be dependent on the class of the beyblade which there are 4 of(attack(worst overall), defense(2nd best overall), stamina(best overall), balance(2nd worst overall)) and there will also be a universal stamina rating.  For example an attack type beyblade may have "excellent" stamina for its class but only "good" stamina on the universal rating.
+- All of these properties will be stored on a dictionary.
+  
+ 
 - Evaluate overall build strength and price fairness by generating rankings and comparing total performance vs. market price.
