@@ -19,6 +19,8 @@
 
 - The program also aims to better collate tournament data across various sites in order to paint a better picture on the performance of certain combos across various regions and tournaments.
 
+- We will be doing build rankings by collecting data about which builds/blades work best in standard stadiums. From there, we can check the stats of the builds to get a model on how important each stat is. Based on this collected data, we can extrapolate how unpaired builds/blades will rank against each other.
+
 ![Sample Diagram](https://i.ibb.co/dsPCm0nK/yaaaayyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy.png)
 
 ### Goals:
@@ -27,4 +29,4 @@ The long-term goal of this project is to provide bladers with a Beyblade X ident
 - Store and display part attributes, including spin direction, tier, type, stamina, speed, and price. Tier will be determined by the blade's overall performance in tournaments. Types will be based on what the manufacturer (Takara Tomy) puts on its official specifications and the type on the box the blade is packaged in.
 - Pricing will be determined by the retail price or lowest price you can get the beyblade, but if the beyblade can be found in a set, the retail price of that set will also be included.
 - Stamina will be based on player data and user testing and will have 5 tiers. These are ranked from best to worst, being: Top-tier, Excellent, Good, Average, and Poor, and these will be evaluated differently depending on the class of the beyblade which there are 4 of. These in order from best to worst are: Stamina, Defense, Balance, and Attack. There will also be a universal stamina rating. For example an attack type beyblade may have "Excellent" stamina for its class but may only have "Good" stamina on the universal rating.
-- Evaluate overall build strength and price fairness by generating ranking and comparing total performance vs. market price. We will be doing the rankings by collecting data about which builds/blades work best in standard stadiums. From there, we can check the stats of the builds to get a model on how important each stat is. Based on this collected data, we can extrapolate how unpaired builds/blades will rank against each other.
+- Evaluate overall build strength and price fairness by generating ranking and comparing total performance vs. market price. 
