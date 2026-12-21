@@ -15,6 +15,10 @@
 
 - Our target demographic is people who are interested in beyblades, both beginners and veterans who would like to get great deals.
 
+- It aims to help users better understand blading and how they can build their combos more efficiently and more cost effectively for a better and more enjoyable blading experience.
+
+- The program also aims to better collate tournament data across various sites in order to paint a better picture on the performance of certain combos across various regions and tournaments.
+
 ![Sample Diagram](https://i.ibb.co/dsPCm0nK/yaaaayyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy.png)
 
 ### Goals:
