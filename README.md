@@ -19,13 +19,8 @@
 
 ### Goals:
 The long-term goal of this project is to provide bladers with a Beyblade X identifier and builder that displays the competitive strength and price fairness of custom builds. This helps buyers nationwide to identify the strongest combinations and find the best deals.
- 
-- Make an abstract inheritance hierarchy in Python where BeybladeX (ABC) inherits from Beyblade (ABC), and subclasses (BeybladeX(BX), BeybladeX(UX), and BeybladeX(CX)) inherit from BeybladeX. 
-- Apply object composition by combining Blade, Ratchet, and Bit objects (along with CX-specific blade2 and locking_chip attributes) into complete Beyblade instances using __init__ constructors. 
-- Store and display part attributes, including spin direction, tier, types, stamina, speed, and pricing, through a standardized show_info() method across all classes. Tier will be determined by overall performance in tournament. Types will be based on what the manfacturer(Takara Tomy) puts on its official "specs" and type on the box it is packaged in.
-- Pricing will be determined by retail prices/lowest price you can get the beyblade(however we will include teh retail price of a set if a beyblade can be found in that set).
-- Stamina will be based on player data and user testing and will have 5 tiers(Top tier, Excellent, Good, Average, POOR) and will be dependent on the class of the beyblade which there are 4 of(attack(worst overall), defense(2nd best overall), stamina(best overall), balance(2nd worst overall)) and there will also be a universal stamina rating.  For example an attack type beyblade may have "excellent" stamina for its class but only "good" stamina on the universal rating.
-- All of these properties will be stored on a dictionary.
-  
  
+- Store and display part attributes, including spin direction, tier, type, stamina, speed, and price. Tier will be determined by the blade's overall performance in tournaments. Types will be based on what the manufacturer (Takara Tomy) puts on its official specifications and the type on the box the blade is packaged in.
+- Pricing will be determined by the retail price or lowest price you can get the beyblade, but if the beyblade can be found in a set, the retail price of that set will also be included.
+- Stamina will be based on player data and user testing and will have 5 tiers. These are ranked from best to worst, being: Top-tier, Excellent, Good, Average, and Poor, and these will be evaluated differently depending on the class of the beyblade which there are 4 of. These in order from best to worst are: Stamina, Defense, Balance, and Attack. There will also be a universal stamina rating. For example an attack type beyblade may have "Excellent" stamina for its class but may only have "Good" stamina on the universal rating.
 - Evaluate overall build strength and price fairness by generating rankings and comparing total performance vs. market price.
