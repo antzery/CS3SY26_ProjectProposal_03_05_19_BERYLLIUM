@@ -19,7 +19,7 @@
 
 - The program also aims to better collate tournament data across various sites in order to paint a better picture on the performance of certain combos across various regions and tournaments.
 
-- We will be doing build rankings by collecting data about which builds/blades work best in standard stadiums. From there, we can check the stats of the builds to get a model on how important each stat is. Based on this collected data, we can extrapolate how unpaired builds/blades will rank against each other.
+- We will be doing build rankings by collecting data about which builds/blades work best in standard stadiums. From there, we can check the stats of the builds to get a model on how important each stat is. Based on this collected data, we can create a model and extrapolate how unpaired builds/blades will rank against each other.
 
 ![Sample Diagram](https://i.ibb.co/kssCxHWc/1.png)
 
