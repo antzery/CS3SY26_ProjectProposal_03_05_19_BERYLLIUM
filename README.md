@@ -21,7 +21,7 @@
 
 - We will be doing build rankings by collecting data about which builds/blades work best in standard stadiums. From there, we can check the stats of the builds to get a model on how important each stat is. Based on this collected data, we can extrapolate how unpaired builds/blades will rank against each other.
 
-![Sample Diagram](https://i.ibb.co/WNfgydcT/1.png)
+![Sample Diagram](https://i.ibb.co/kssCxHWc/1.png)
 
 ### Goals:
 The long-term goal of this project is to provide bladers with a Beyblade X identifier and builder that displays the competitive strength and price fairness of custom builds. This helps buyers nationwide to identify the strongest combinations and find the best deals.
